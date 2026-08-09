@@ -1,0 +1,5 @@
+[
+  {"id": "SVC-001", "domain": "Software & AI", "name": "UI/UX Redesign", "description": "Full redesign of an app's UI and experience.", "standard_rate": 2000, "unit": "fixed"},
+  {"id": "SVC-004", "domain": "Software & AI", "name": "AI Chatbot Development", "description": "Design and development of an AI-powered chatbot.", "standard_rate": 4500, "unit": "fixed"},
+  {"id": "SVC-008", "domain": "Marketing", "name": "Social Media Management", "description": "Monthly management of client social media accounts.", "standard_rate": 800, "unit": "month"}
+]

@@ -1,0 +1,33 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables / secrets
+.env
+.env.local
+.env.*.local
+
+# Generated outputs
+invoice_module/outputs/
+invoice_module/vector_store/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python distribution / packaging
+dist/
+build/
+*.egg-info/
+*.whl
+
+# Virtual environments
+venv/
+.venv/
+env/

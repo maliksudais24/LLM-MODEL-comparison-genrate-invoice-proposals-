@@ -1,0 +1,6 @@
+PROPOSAL - Careem - AI Chatbot Development
+
+We are pleased to submit this proposal to Careem for the development of an AI-powered
+customer support chatbot, including LLM integration and training.
+
+Payment terms: 40% deposit to begin work. Proposal valid for 30 days.
